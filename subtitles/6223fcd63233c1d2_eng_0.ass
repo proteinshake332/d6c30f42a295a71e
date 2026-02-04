@@ -1,0 +1,555 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.90,0:00:02.93,Default,,0,0,0,,(Juniper)\N'Ray Ray, uh, what did you do?'
+Dialogue: 0,0:00:02.93,0:00:05.03,Default,,0,0,0,,- 'What?'\N- What did you do?
+Dialogue: 0,0:00:05.03,0:00:07.36,Default,,0,0,0,,- Nothing.\N- Nothing?
+Dialogue: 0,0:00:07.37,0:00:09.90,Default,,0,0,0,,'We've got 400 pounds of slug\Nin our toilet.'
+Dialogue: 0,0:00:09.90,0:00:11.27,Default,,0,0,0,,What did you do?
+Dialogue: 0,0:00:11.27,0:00:13.37,Default,,0,0,0,,Oh, all I did was\Nmix some of those potions
+Dialogue: 0,0:00:13.37,0:00:15.24,Default,,0,0,0,,some of that blue crud\Nthat smells like feet
+Dialogue: 0,0:00:15.23,0:00:17.30,Default,,0,0,0,,and the orange jelly\Nthat vibrates.
+Dialogue: 0,0:00:17.30,0:00:19.87,Default,,0,0,0,,But look what I've made!\NHa ha ha!
+Dialogue: 0,0:00:19.87,0:00:23.20,Default,,0,0,0,,Oh, Ray Ray,\NI have a field trip today
+Dialogue: 0,0:00:23.20,0:00:25.07,Default,,0,0,0,,I really don't have\Ntime to unclog
+Dialogue: 0,0:00:25.07,0:00:26.67,Default,,0,0,0,,our toilet full of monsters.
+Dialogue: 0,0:00:26.67,0:00:29.54,Default,,0,0,0,,What possessed you to throw it\Nin the toilet?
+Dialogue: 0,0:00:29.53,0:00:31.93,Default,,0,0,0,,He throws everything\Nin the toilet.
+Dialogue: 0,0:00:31.93,0:00:34.36,Default,,0,0,0,,That's true. Can we keep him?
+Dialogue: 0,0:00:34.37,0:00:36.90,Default,,0,0,0,,Only if he doesn't eat us.
+Dialogue: 0,0:00:36.90,0:00:39.57,Default,,0,0,0,,Hey! This is my good bat.
+Dialogue: 0,0:00:39.57,0:00:43.70,Default,,0,0,0,,[groans]\NMonroe, is there a counterspell\Nfor worm boy here?
+Dialogue: 0,0:00:43.70,0:00:46.77,Default,,0,0,0,,I can't tell if it's\Na transmogrification spell
+Dialogue: 0,0:00:46.77,0:00:48.54,Default,,0,0,0,,or an unleashed tarabac demon.
+Dialogue: 0,0:00:48.53,0:00:50.26,Default,,0,0,0,,It makes quite a difference,\Nyou know.
+Dialogue: 0,0:00:50.27,0:00:55.24,Default,,0,0,0,,Whatever he is,\Nhe really smells bad. Ha ha!
+Dialogue: 0,0:00:55.23,0:00:56.50,Default,,0,0,0,,Ow!
+Dialogue: 0,0:00:56.50,0:00:57.80,Default,,0,0,0,,Ow! Ow!
+Dialogue: 0,0:00:57.80,0:01:01.47,Default,,0,0,0,,Get out of our toilet,\Ndork-face.
+Dialogue: 0,0:01:01.47,0:01:02.64,Default,,0,0,0,,Oh!
+Dialogue: 0,0:01:02.63,0:01:04.53,Default,,0,0,0,,[water flushing]\NHuh?
+Dialogue: 0,0:01:04.90,0:01:06.33,Default,,0,0,0,,splash
+Dialogue: 0,0:01:10.13,0:01:13.73,Default,,0,0,0,,- Do it again!\N- Shut up.
+Dialogue: 0,0:01:13.73,0:01:17.23,Default,,0,0,0,,Not exactly the textbook method\Nof dispensing with beasties.
+Dialogue: 0,0:01:17.23,0:01:19.43,Default,,0,0,0,,There's room in this toilet\Nfor one more.
+Dialogue: 0,0:01:19.43,0:01:22.36,Default,,0,0,0,,- Do you like surfing?\N- You know, I'll pass.
+Dialogue: 0,0:01:22.37,0:01:23.47,Default,,0,0,0,,[burping]
+Dialogue: 0,0:01:23.47,0:01:25.24,Default,,0,0,0,,(all)\NEw!
+Dialogue: 0,0:01:26.30,0:01:29.13,Default,,0,0,0,,♪ In a world full of monsters\Nand demons ♪
+Dialogue: 0,0:01:29.13,0:01:31.50,Default,,0,0,0,,♪ June is the only one\Nwho sees them ♪
+Dialogue: 0,0:01:31.50,0:01:34.13,Default,,0,0,0,,♪ When evil beasts start\Ntheir plotting and scheming ♪
+Dialogue: 0,0:01:34.13,0:01:36.83,Default,,0,0,0,,♪ She kicks butt and sends\Nthem home screaming ♪
+Dialogue: 0,0:01:36.83,0:01:39.96,Default,,0,0,0,,♪ Sends them home scream-m-ing ♪
+Dialogue: 0,0:01:39.97,0:01:42.20,Default,,0,0,0,,♪ Go go go go go go ♪
+Dialogue: 0,0:01:43.67,0:01:45.07,Default,,0,0,0,,♪ You can't stop the girl ♪
+Dialogue: 0,0:01:45.07,0:01:48.77,Default,,0,0,0,,♪ Go go go go go go ♪
+Dialogue: 0,0:01:48.77,0:01:50.40,Default,,0,0,0,,♪ You can't stop the girl ♪
+Dialogue: 0,0:01:50.40,0:01:53.33,Default,,0,0,0,,♪ When crazy creatures come\NJune has to stop them ♪
+Dialogue: 0,0:01:53.33,0:01:55.80,Default,,0,0,0,,♪ But she'd be happy\Nif it wasn't her problem ♪
+Dialogue: 0,0:01:55.80,0:01:58.37,Default,,0,0,0,,♪ And she's the one who has\Nto resolve them ♪
+Dialogue: 0,0:01:58.37,0:02:01.70,Default,,0,0,0,,♪ Has to resolve the-e-em ♪
+Dialogue: 0,0:02:01.70,0:02:05.30,Default,,0,0,0,,♪ Go go go go go ♪
+Dialogue: 0,0:02:05.30,0:02:08.07,Default,,0,0,0,,♪ You can't stop the girl ♪♪
+Dialogue: 0,0:02:10.50,0:02:11.27,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:11.27,0:02:13.54,Default,,0,0,0,,♪ Aah aah aah ♪♪
+Dialogue: 0,0:02:13.53,0:02:15.80,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:02:17.03,0:02:19.23,Default,,0,0,0,,You know, I liked the museum\Na whole lot better
+Dialogue: 0,0:02:19.23,0:02:21.06,Default,,0,0,0,,before it was sold to the mall.
+Dialogue: 0,0:02:21.07,0:02:24.10,Default,,0,0,0,,Seriously this is the worst\Nfield trip ever.
+Dialogue: 0,0:02:24.10,0:02:25.20,Default,,0,0,0,,It's not so bad.
+Dialogue: 0,0:02:25.20,0:02:28.17,Default,,0,0,0,,They have a full\NPicasso exhibit.
+Dialogue: 0,0:02:28.17,0:02:30.44,Default,,0,0,0,,Yeah, Jeff Picasso.
+Dialogue: 0,0:02:30.43,0:02:32.40,Default,,0,0,0,,He makes sculptures out of lint.
+Dialogue: 0,0:02:32.40,0:02:34.57,Default,,0,0,0,,Worst ever.
+Dialogue: 0,0:02:34.57,0:02:36.10,Default,,0,0,0,,Roger, hurry up!
+Dialogue: 0,0:02:36.10,0:02:38.17,Default,,0,0,0,,(Roger)\N'I'm coming.'
+Dialogue: 0,0:02:38.17,0:02:41.70,Default,,0,0,0,,Look what I got at King Henry's\NMedieval Food Court.
+Dialogue: 0,0:02:41.70,0:02:44.10,Default,,0,0,0,,You guys want some?\NIt's filled with cheese.
+Dialogue: 0,0:02:44.63,0:02:46.26,Default,,0,0,0,,[chomping]
+Dialogue: 0,0:02:48.10,0:02:50.10,Default,,0,0,0,,Hey, you get a haircut?
+Dialogue: 0,0:02:50.10,0:02:52.27,Default,,0,0,0,,Why'd you get a haircut\Nfor a field trip?
+Dialogue: 0,0:02:52.27,0:02:54.44,Default,,0,0,0,,Well, I just felt that I should,\Nyou know
+Dialogue: 0,0:02:54.43,0:02:56.26,Default,,0,0,0,,look my best\Nfor all of the learning.
+Dialogue: 0,0:02:56.27,0:02:57.77,Default,,0,0,0,,Who was it that said,\N``If you look good``
+Dialogue: 0,0:02:57.77,0:02:59.07,Default,,0,0,0,,``you learn good,`` hmm, right?
+Dialogue: 0,0:02:59.07,0:03:01.90,Default,,0,0,0,,It's because you're paired up\Nwith Marcus Conner
+Dialogue: 0,0:03:01.90,0:03:04.30,Default,,0,0,0,,for your class project, right?
+Dialogue: 0,0:03:04.30,0:03:05.83,Default,,0,0,0,,That has nothing to do with it.
+Dialogue: 0,0:03:05.83,0:03:09.63,Default,,0,0,0,,Marcus rocks. Sharp dresser\Nand never gives wedgies.
+Dialogue: 0,0:03:09.63,0:03:11.90,Default,,0,0,0,,You got to respect that.
+Dialogue: 0,0:03:11.90,0:03:15.93,Default,,0,0,0,,I'd much rather do my report\Nwith Marcus than Todd Feldman.
+Dialogue: 0,0:03:15.93,0:03:19.46,Default,,0,0,0,,Greetings, padawan.\NIt is I, Qui-Gon Todd.
+Dialogue: 0,0:03:19.47,0:03:23.47,Default,,0,0,0,,We have been instructed by\Nthe Jedi Council to investigate
+Dialogue: 0,0:03:23.47,0:03:27.54,Default,,0,0,0,,and report on the mysteries\Nof the North American elk.
+Dialogue: 0,0:03:27.53,0:03:30.46,Default,,0,0,0,,You call me padawan again,\Nfreak show
+Dialogue: 0,0:03:30.47,0:03:33.64,Default,,0,0,0,,and you'll be eating\Na lightsaber!
+Dialogue: 0,0:03:33.63,0:03:36.06,Default,,0,0,0,,Marcus likes you, like,\Nlikes you likes you.
+Dialogue: 0,0:03:36.07,0:03:38.20,Default,,0,0,0,,I can tell. I have a sense\Nabout these things.
+Dialogue: 0,0:03:38.20,0:03:40.67,Default,,0,0,0,,[slurping]\NShe does. It's totally creepy.
+Dialogue: 0,0:03:40.67,0:03:42.60,Default,,0,0,0,,[sighs]\NWill all of you just quit it?
+Dialogue: 0,0:03:42.60,0:03:44.53,Default,,0,0,0,,I have to do a report\Non the mummy exhibit
+Dialogue: 0,0:03:44.53,0:03:46.73,Default,,0,0,0,,with Marcus Conner,\Nand that's all there is to it.
+Dialogue: 0,0:03:46.73,0:03:47.96,Default,,0,0,0,,It's just a report.
+Dialogue: 0,0:03:47.97,0:03:49.27,Default,,0,0,0,,I-I mean, there is no question
+Dialogue: 0,0:03:49.27,0:03:50.97,Default,,0,0,0,,that Marcus\Nis a ninth degree babe
+Dialogue: 0,0:03:50.97,0:03:53.00,Default,,0,0,0,,with the great hair\Nand the cute smile
+Dialogue: 0,0:03:53.00,0:03:54.20,Default,,0,0,0,,but that doesn't change the fact
+Dialogue: 0,0:03:54.20,0:03:56.63,Default,,0,0,0,,that he's standing\Nright behind me, right?
+Dialogue: 0,0:03:56.63,0:03:58.13,Default,,0,0,0,,Marcus, 'sup?
+Dialogue: 0,0:03:58.13,0:04:00.26,Default,,0,0,0,,- Want some pig?\N- Nah, I'm good.
+Dialogue: 0,0:04:00.27,0:04:03.04,Default,,0,0,0,,Hey, June, so you wanna go\Ncheck out this mummy?
+Dialogue: 0,0:04:03.03,0:04:05.26,Default,,0,0,0,,Oh, um, yeah, sure, yeah.
+Dialogue: 0,0:04:05.27,0:04:06.90,Default,,0,0,0,,Ha ha, I want my mummy.
+Dialogue: 0,0:04:06.90,0:04:08.10,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:04:08.10,0:04:09.90,Default,,0,0,0,,That could have been worse.
+Dialogue: 0,0:04:09.90,0:04:12.20,Default,,0,0,0,,- Yeah?\N- No, not really.
+Dialogue: 0,0:04:12.20,0:04:14.63,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:04:14.63,0:04:16.26,Default,,0,0,0,,(Marcus)\N'He's called Khommen-Ghetit'
+Dialogue: 0,0:04:16.27,0:04:19.44,Default,,0,0,0,,and he's supposed to be, wow,\Nlike 3000 years old.
+Dialogue: 0,0:04:19.43,0:04:21.40,Default,,0,0,0,,Except unlike\Nmost Egyptian mummies
+Dialogue: 0,0:04:21.40,0:04:23.37,Default,,0,0,0,,this guy wasn't buried\Nwith a mountain of riches.
+Dialogue: 0,0:04:23.37,0:04:26.10,Default,,0,0,0,,Well, maybe, he lost it\Nin a pyramid scheme.
+Dialogue: 0,0:04:26.10,0:04:28.30,Default,,0,0,0,,- Yeah?\N- Ha ha, uh, no.
+Dialogue: 0,0:04:28.30,0:04:31.60,Default,,0,0,0,,I was just kidding, y-you know,\Na pyramid scheme.
+Dialogue: 0,0:04:31.60,0:04:34.03,Default,,0,0,0,,Pyramids of Egypt? Mummy?
+Dialogue: 0,0:04:34.03,0:04:36.33,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:04:37.77,0:04:39.10,Default,,0,0,0,,Hey, I saw this thing on TV
+Dialogue: 0,0:04:39.10,0:04:41.17,Default,,0,0,0,,that the Egyptians\Ndidn't build the pyramids.
+Dialogue: 0,0:04:41.17,0:04:42.97,Default,,0,0,0,,That they were made by aliens.
+Dialogue: 0,0:04:42.97,0:04:44.10,Default,,0,0,0,,Yeah, but I heard that it was
+Dialogue: 0,0:04:44.10,0:04:45.97,Default,,0,0,0,,the Donnybuck Goblins\Nfrom Mars One.
+Dialogue: 0,0:04:45.97,0:04:49.27,Default,,0,0,0,,- Who?\N- Oh, oh, uh..
+Dialogue: 0,0:04:49.27,0:04:53.17,Default,,0,0,0,,Hey, what do you suppose\Nthese tablets say?
+Dialogue: 0,0:04:53.17,0:04:55.37,Default,,0,0,0,,Don't know.\NWhat language is that?
+Dialogue: 0,0:04:55.37,0:04:59.04,Default,,0,0,0,,- Wait, this is Balmain.\N- What's Balmain?
+Dialogue: 0,0:04:59.03,0:05:00.76,Default,,0,0,0,,Old dead language.
+Dialogue: 0,0:05:00.77,0:05:04.30,Default,,0,0,0,,Hmm, but I think I know\Nwhere we can get a translation.
+Dialogue: 0,0:05:06.23,0:05:09.40,Default,,0,0,0,,Absolutely not. I will not be\Na party to this.
+Dialogue: 0,0:05:09.40,0:05:11.63,Default,,0,0,0,,Monroe,\Nit's your job to help me!
+Dialogue: 0,0:05:11.63,0:05:15.13,Default,,0,0,0,,No, it's my job to assist\Nthe Te Xuan Ze
+Dialogue: 0,0:05:15.13,0:05:16.60,Default,,0,0,0,,in maintaining the harmony
+Dialogue: 0,0:05:16.60,0:05:19.00,Default,,0,0,0,,between humanity\Nand the world of magic.
+Dialogue: 0,0:05:19.00,0:05:20.90,Default,,0,0,0,,Not to help you cheat\Non your homework.
+Dialogue: 0,0:05:20.90,0:05:25.27,Default,,0,0,0,,It's not cheating, I'm just\Nutilizing all of my assets.
+Dialogue: 0,0:05:25.27,0:05:28.67,Default,,0,0,0,,Some people use encyclopedias,\NI use a small annoying dog
+Dialogue: 0,0:05:28.67,0:05:31.77,Default,,0,0,0,,who speaks Balmain, and gets gas\Nwhen he eats Indian food.
+Dialogue: 0,0:05:31.77,0:05:34.57,Default,,0,0,0,,Ooh, do I offend her majesty?
+Dialogue: 0,0:05:34.57,0:05:35.67,Default,,0,0,0,,Translate this!
+Dialogue: 0,0:05:35.67,0:05:37.67,Default,,0,0,0,,What do you think I am?\NThe internet?
+Dialogue: 0,0:05:37.67,0:05:40.57,Default,,0,0,0,,No, the internet doesn't tend\Nto complain this much.
+Dialogue: 0,0:05:40.57,0:05:42.64,Default,,0,0,0,,Everything okay?
+Dialogue: 0,0:05:42.63,0:05:44.33,Default,,0,0,0,,I heard yelling.
+Dialogue: 0,0:05:46.10,0:05:47.93,Default,,0,0,0,,Oh, yeah, yeah.
+Dialogue: 0,0:05:47.93,0:05:49.43,Default,,0,0,0,,Bad dog.
+Dialogue: 0,0:05:49.43,0:05:50.80,Default,,0,0,0,,Bad dog, Monroe.
+Dialogue: 0,0:05:50.80,0:05:52.70,Default,,0,0,0,,Stop that! Bad boy!
+Dialogue: 0,0:05:52.70,0:05:54.33,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:05:54.33,0:05:55.50,Default,,0,0,0,,thud
+Dialogue: 0,0:05:56.23,0:05:58.50,Default,,0,0,0,,And what a proud moment this is.
+Dialogue: 0,0:05:58.50,0:06:01.53,Default,,0,0,0,,[chuckles]\NI can't tell you how many times
+Dialogue: 0,0:06:01.53,0:06:04.60,Default,,0,0,0,,my dog has actually eaten\Nmy homework.
+Dialogue: 0,0:06:04.60,0:06:08.03,Default,,0,0,0,,Yeah, for a little guy, he sure\Nseems to have a lot of attitude.
+Dialogue: 0,0:06:08.03,0:06:09.93,Default,,0,0,0,,You have no idea.
+Dialogue: 0,0:06:09.93,0:06:12.03,Default,,0,0,0,,Not much chance of getting\Nthis translated.
+Dialogue: 0,0:06:12.03,0:06:13.76,Default,,0,0,0,,Yeah, sorry.
+Dialogue: 0,0:06:13.77,0:06:16.54,Default,,0,0,0,,I guess we'll have to go back\Nto the museum tomorrow.
+Dialogue: 0,0:06:16.53,0:06:17.60,Default,,0,0,0,,Eh. No big deal.
+Dialogue: 0,0:06:17.60,0:06:19.23,Default,,0,0,0,,It's not like the mummy's\Ngoing anywhere.
+Dialogue: 0,0:06:19.23,0:06:23.86,Default,,0,0,0,,(male #1)\N'Return to this plane,\NO Great One.'
+Dialogue: 0,0:06:23.87,0:06:26.27,Default,,0,0,0,,'End your long sleep'
+Dialogue: 0,0:06:26.27,0:06:30.07,Default,,0,0,0,,by the darkness\Nthat eclipses the dawn
+Dialogue: 0,0:06:30.07,0:06:33.67,Default,,0,0,0,,and the light\Nthat fuels the day.
+Dialogue: 0,0:06:33.67,0:06:37.60,Default,,0,0,0,,Rise by the eye of the Bastu
+Dialogue: 0,0:06:37.60,0:06:40.27,Default,,0,0,0,,by the hand of Ramatt.
+Dialogue: 0,0:06:40.27,0:06:43.97,Default,,0,0,0,,Rise, O Great Khommen-Ghetit.
+Dialogue: 0,0:06:43.97,0:06:47.97,Default,,0,0,0,,Rise! Rise!
+Dialogue: 0,0:06:47.97,0:06:50.27,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:06:53.37,0:06:54.90,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:06:54.90,0:06:57.13,Default,,0,0,0,,O Great One, is it true?
+Dialogue: 0,0:06:57.13,0:06:59.23,Default,,0,0,0,,Have you awakened?
+Dialogue: 0,0:07:00.83,0:07:02.10,Default,,0,0,0,,Yee-ha!
+Dialogue: 0,0:07:02.10,0:07:03.77,Default,,0,0,0,,You bet I have,\NI'm wound tighter
+Dialogue: 0,0:07:03.77,0:07:06.30,Default,,0,0,0,,than a three ton pinata\Nin an octopus square dance.
+Dialogue: 0,0:07:06.30,0:07:08.60,Default,,0,0,0,,- Woo-hoo!\N- Heck is this?
+Dialogue: 0,0:07:08.60,0:07:09.73,Default,,0,0,0,,Khommen-Ghetit?
+Dialogue: 0,0:07:09.73,0:07:12.46,Default,,0,0,0,,That's me, son.\NYou called and I have answered.
+Dialogue: 0,0:07:12.47,0:07:14.54,Default,,0,0,0,,I am hotter than a sumo wrestler\Nin Miami beach.
+Dialogue: 0,0:07:14.53,0:07:18.83,Default,,0,0,0,,Ha ha, somebody dance with me,\NI got me the fevers.
+Dialogue: 0,0:07:18.83,0:07:21.60,Default,,0,0,0,,Yeah, wait, sorry, excuse me.
+Dialogue: 0,0:07:21.60,0:07:26.13,Default,,0,0,0,,Uh, you are the great sublime\Nand exalted Khommen-Ghetit?
+Dialogue: 0,0:07:26.13,0:07:28.83,Default,,0,0,0,,You can bet\Nyour hot handled honey
+Dialogue: 0,0:07:28.83,0:07:30.56,Default,,0,0,0,,but everybody calls me Skeeter.
+Dialogue: 0,0:07:30.57,0:07:31.74,Default,,0,0,0,,Oh, come on now.
+Dialogue: 0,0:07:31.73,0:07:34.00,Default,,0,0,0,,Alright, now I'm gonna needs me
+Dialogue: 0,0:07:34.00,0:07:36.57,Default,,0,0,0,,as the Frenchies say,\Nsome accoutrements.
+Dialogue: 0,0:07:36.57,0:07:38.40,Default,,0,0,0,,Get me one of them\Ncellular phones
+Dialogue: 0,0:07:38.40,0:07:40.30,Default,,0,0,0,,a secretary who can make\Na decent pot of coffee
+Dialogue: 0,0:07:40.30,0:07:43.47,Default,,0,0,0,,a flat screen TV,\Nand, oh, yeah, new duds
+Dialogue: 0,0:07:43.47,0:07:45.34,Default,,0,0,0,,'cause these here bandages\Npassed ripe..'
+Dialogue: 0,0:07:45.33,0:07:47.03,Default,,0,0,0,,[sniffing]\N...whoo
+Dialogue: 0,0:07:47.03,0:07:49.20,Default,,0,0,0,,...about 1200 years ago.
+Dialogue: 0,0:07:49.20,0:07:51.57,Default,,0,0,0,,Come on, now, fellas.\NGet your boots on.
+Dialogue: 0,0:07:51.57,0:07:53.37,Default,,0,0,0,,The rodeo's in town.
+Dialogue: 0,0:07:53.37,0:07:54.37,Default,,0,0,0,,splat
+Dialogue: 0,0:07:54.37,0:07:55.67,Default,,0,0,0,,Whoo!
+Dialogue: 0,0:07:58.07,0:07:59.60,Default,,0,0,0,,I like him.
+Dialogue: 0,0:07:59.60,0:08:01.07,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:08:01.07,0:08:02.40,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:08:02.40,0:08:04.97,Default,,0,0,0,,Man, will you look at this?\NI don't get it.
+Dialogue: 0,0:08:04.97,0:08:06.87,Default,,0,0,0,,There's a ton\Nof valuable art inside
+Dialogue: 0,0:08:06.87,0:08:08.50,Default,,0,0,0,,why would anybody\Nwanna steal some mummy?
+Dialogue: 0,0:08:08.50,0:08:10.47,Default,,0,0,0,,Oh, man,\Nwe've got a report to do
+Dialogue: 0,0:08:10.47,0:08:12.97,Default,,0,0,0,,and our subject is missing\Nin action.
+Dialogue: 0,0:08:12.97,0:08:14.87,Default,,0,0,0,,Come on. We can still swing it.
+Dialogue: 0,0:08:14.87,0:08:16.70,Default,,0,0,0,,You've got your big brain\Non the job.
+Dialogue: 0,0:08:16.70,0:08:18.87,Default,,0,0,0,,[chuckles]\NOh, my brain's not..
+Dialogue: 0,0:08:18.87,0:08:21.24,Default,,0,0,0,,Well, it's not that big.
+Dialogue: 0,0:08:21.23,0:08:22.66,Default,,0,0,0,,Nah, you got the goods.
+Dialogue: 0,0:08:22.67,0:08:25.44,Default,,0,0,0,,You knew those tablets\Nwere in...whatever.
+Dialogue: 0,0:08:25.43,0:08:26.66,Default,,0,0,0,,Malbeman..
+Dialogue: 0,0:08:26.67,0:08:28.37,Default,,0,0,0,,- Balmain.\N- Right.
+Dialogue: 0,0:08:28.37,0:08:30.30,Default,,0,0,0,,All we have to do is point you\Nin the right direction
+Dialogue: 0,0:08:30.30,0:08:31.93,Default,,0,0,0,,and you can make\Nwith the mad research.
+Dialogue: 0,0:08:31.93,0:08:33.00,Default,,0,0,0,,Just tell me how I can help.
+Dialogue: 0,0:08:33.00,0:08:34.30,Default,,0,0,0,,Uh, great.
+Dialogue: 0,0:08:34.30,0:08:35.90,Default,,0,0,0,,Uh, sure. Let's go.
+Dialogue: 0,0:08:35.90,0:08:37.73,Default,,0,0,0,,I bet we can totally find stuff.
+Dialogue: 0,0:08:37.73,0:08:38.90,Default,,0,0,0,,First we have to check out the..
+Dialogue: 0,0:08:38.90,0:08:40.43,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:08:40.43,0:08:41.40,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:08:41.40,0:08:43.50,Default,,0,0,0,,I just knew\Nthat was gonna happen.
+Dialogue: 0,0:08:43.50,0:08:44.70,Default,,0,0,0,,June, you okay?
+Dialogue: 0,0:08:44.70,0:08:46.07,Default,,0,0,0,,No, I'm..
+Dialogue: 0,0:08:46.07,0:08:47.74,Default,,0,0,0,,Well, yeah, I, uh..
+Dialogue: 0,0:08:47.73,0:08:49.06,Default,,0,0,0,,Uh, listen, um
+Dialogue: 0,0:08:49.07,0:08:51.00,Default,,0,0,0,,I-I forgot, I-I've got to go\Nto my grandmother's.
+Dialogue: 0,0:08:51.00,0:08:52.37,Default,,0,0,0,,- Oh, okay.\N- Yeah.
+Dialogue: 0,0:08:52.37,0:08:55.24,Default,,0,0,0,,It's just for, like, an hour\Nor so. I-I promise.
+Dialogue: 0,0:08:55.23,0:08:57.86,Default,,0,0,0,,Hey, um,\Nwhy don't you go to the library
+Dialogue: 0,0:08:57.87,0:08:59.04,Default,,0,0,0,,and I'll meet you there, okay?
+Dialogue: 0,0:08:59.03,0:09:00.40,Default,,0,0,0,,Okay, that should be cool.
+Dialogue: 0,0:09:00.40,0:09:01.53,Default,,0,0,0,,Great! Uh, uh..
+Dialogue: 0,0:09:01.53,0:09:02.43,Default,,0,0,0,,See you in an hour.
+Dialogue: 0,0:09:02.43,0:09:05.23,Default,,0,0,0,,I'll, um, bring my big brain.
+Dialogue: 0,0:09:05.23,0:09:07.86,Default,,0,0,0,,Big brain. Such an idiot.
+Dialogue: 0,0:09:13.93,0:09:15.40,Default,,0,0,0,,Uh, that is just gross.
+Dialogue: 0,0:09:15.40,0:09:17.33,Default,,0,0,0,,I would like to go\Njust one week
+Dialogue: 0,0:09:17.33,0:09:20.20,Default,,0,0,0,,without somebody stealing all\Nthe bodies out of a graveyard.
+Dialogue: 0,0:09:20.83,0:09:22.66,Default,,0,0,0,,[cawing]
+Dialogue: 0,0:09:22.67,0:09:25.04,Default,,0,0,0,,Hey, you. Yeah, you, Zippy.
+Dialogue: 0,0:09:25.03,0:09:26.26,Default,,0,0,0,,Hold it right there.
+Dialogue: 0,0:09:26.27,0:09:27.67,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:09:27.67,0:09:29.57,Default,,0,0,0,,Dawn of the icky dead. A zombie?
+Dialogue: 0,0:09:29.57,0:09:31.64,Default,,0,0,0,,Oh, man, I hate zombies.
+Dialogue: 0,0:09:31.63,0:09:33.63,Default,,0,0,0,,Hey! I said freeze!
+Dialogue: 0,0:09:33.63,0:09:35.20,Default,,0,0,0,,[panting]
+Dialogue: 0,0:09:37.73,0:09:39.50,Default,,0,0,0,,[car alarm wailing]
+Dialogue: 0,0:09:39.50,0:09:41.07,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:09:42.53,0:09:45.33,Default,,0,0,0,,(Juniper)\NYou're just making this\Nworse on yourself, pal.
+Dialogue: 0,0:09:46.33,0:09:48.60,Default,,0,0,0,,Got you now, Uncle Fester.
+Dialogue: 0,0:09:48.60,0:09:49.97,Default,,0,0,0,,thud thud thud
+Dialogue: 0,0:09:49.97,0:09:51.87,Default,,0,0,0,,Ow. Let me go.\NI'm late for work.
+Dialogue: 0,0:09:51.87,0:09:53.84,Default,,0,0,0,,I gotta punch in.
+Dialogue: 0,0:09:53.83,0:09:56.56,Default,,0,0,0,,What?
+Dialogue: 0,0:09:56.57,0:09:58.24,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:09:59.53,0:10:02.83,Default,,0,0,0,,Welcome, little lady,\Nto Skeeter Khommen-Ghetit's
+Dialogue: 0,0:10:02.83,0:10:04.96,Default,,0,0,0,,Waffle and Rib Emporium.
+Dialogue: 0,0:10:04.97,0:10:07.77,Default,,0,0,0,,- You gotta be kidding.\N- No, ma'am.
+Dialogue: 0,0:10:07.77,0:10:10.17,Default,,0,0,0,,Come on in and take a gander\Nat the finest eatery
+Dialogue: 0,0:10:10.17,0:10:11.64,Default,,0,0,0,,this burg will ever see.
+Dialogue: 0,0:10:11.63,0:10:14.83,Default,,0,0,0,,We're hotter than a tar roof\Nin Georgia. That's hot.
+Dialogue: 0,0:10:14.83,0:10:17.70,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:10:17.70,0:10:19.53,Default,,0,0,0,,Uh, little help?
+Dialogue: 0,0:10:20.63,0:10:23.06,Default,,0,0,0,,- Sorry, my bad.\N- Yeah, don't worry about it.
+Dialogue: 0,0:10:25.80,0:10:27.47,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:10:27.47,0:10:29.24,Default,,0,0,0,,But, uh, you can't use zombies.
+Dialogue: 0,0:10:29.23,0:10:32.36,Default,,0,0,0,,They're an untapped workforce,\Nand cheap.
+Dialogue: 0,0:10:32.37,0:10:33.64,Default,,0,0,0,,No health or dental plan.
+Dialogue: 0,0:10:33.63,0:10:35.50,Default,,0,0,0,,They're dead,\Nand they ain't got no teeth.
+Dialogue: 0,0:10:35.50,0:10:37.30,Default,,0,0,0,,Look, you're not getting it,\NMethuselah.
+Dialogue: 0,0:10:37.30,0:10:39.77,Default,,0,0,0,,I am the Te Xuan Ze,\Nthe law in these parts
+Dialogue: 0,0:10:39.77,0:10:43.00,Default,,0,0,0,,and I am telling you,\NI will not let you do this.
+Dialogue: 0,0:10:43.00,0:10:45.93,Default,,0,0,0,,I know, and I'm telling you..
+Dialogue: 0,0:10:45.93,0:10:47.93,Default,,0,0,0,,..I ain't asking permission.
+Dialogue: 0,0:10:47.93,0:10:49.76,Default,,0,0,0,,[screams]
+Dialogue: 0,0:10:53.27,0:10:56.20,Default,,0,0,0,,(man on TV)\N'Have you heard about Orchid\NBay's new dining sensation?'
+Dialogue: 0,0:10:56.20,0:10:58.17,Default,,0,0,0,,'Why, it's\NUncle Skeeter's joint.'
+Dialogue: 0,0:10:58.17,0:10:59.47,Default,,0,0,0,,♪ If you got a hankerin' ♪
+Dialogue: 0,0:10:59.47,0:11:01.84,Default,,0,0,0,,♪ And you're hungerin'\Nfor some chow ♪
+Dialogue: 0,0:11:01.83,0:11:03.63,Default,,0,0,0,,♪ Come on down\Nand get yourself ♪
+Dialogue: 0,0:11:03.63,0:11:05.46,Default,,0,0,0,,♪ The best chow around ♪
+Dialogue: 0,0:11:05.47,0:11:07.34,Default,,0,0,0,,♪ Where portions are humongous ♪
+Dialogue: 0,0:11:07.33,0:11:09.36,Default,,0,0,0,,♪ And diets are for jerks ♪
+Dialogue: 0,0:11:09.37,0:11:12.74,Default,,0,0,0,,♪ Belly up to the diet\Nthat really works ♪
+Dialogue: 0,0:11:12.73,0:11:14.80,Default,,0,0,0,,♪ We got a goat on a hat box\Nchicken on a carpet ♪
+Dialogue: 0,0:11:14.80,0:11:16.80,Default,,0,0,0,,♪ There's a tap dancing monkey\Njumpin' on a pot ♪
+Dialogue: 0,0:11:16.80,0:11:18.63,Default,,0,0,0,,♪ Hippies juggling penguins\Nan ape in a suit ♪
+Dialogue: 0,0:11:18.63,0:11:20.80,Default,,0,0,0,,♪ There's nine happy sheepdogs\Nand an old coot ♪
+Dialogue: 0,0:11:20.80,0:11:22.73,Default,,0,0,0,,♪ There are dogs playin' poker ♪
+Dialogue: 0,0:11:22.73,0:11:24.43,Default,,0,0,0,,♪ And a hippo eatin' corn ♪
+Dialogue: 0,0:11:24.43,0:11:26.36,Default,,0,0,0,,♪ There's a bearded lady\Nplaying a French horn ♪
+Dialogue: 0,0:11:26.37,0:11:28.20,Default,,0,0,0,,♪ Got ribs every mornin'\Nand waffles every night ♪
+Dialogue: 0,0:11:28.20,0:11:30.20,Default,,0,0,0,,♪ We're on fire\Nif it don't go right ♪
+Dialogue: 0,0:11:30.20,0:11:31.83,Default,,0,0,0,,♪ We're open every day\Nand we don't disappoint ♪
+Dialogue: 0,0:11:31.83,0:11:37.23,Default,,0,0,0,,♪ So split your pants\Nat Uncle Skeeter's joint ♪♪
+Dialogue: 0,0:11:37.23,0:11:39.26,Default,,0,0,0,,Get your butts in here,\Nthis here bit don't pay
+Dialogue: 0,0:11:39.27,0:11:42.20,Default,,0,0,0,,for itself. Yee-haw!
+Dialogue: 0,0:11:42.20,0:11:44.73,Default,,0,0,0,,(man on TV)\N'Come on down\Nto Skeeter Khommen-Ghetit's'
+Dialogue: 0,0:11:44.73,0:11:46.73,Default,,0,0,0,,'Waffle and Rib Emporium.'
+Dialogue: 0,0:11:46.73,0:11:48.70,Default,,0,0,0,,- Uh-oh!\N- Hey.
+Dialogue: 0,0:11:48.70,0:11:52.03,Default,,0,0,0,,Wasn't that the mummy\NJune asked you about?
+Dialogue: 0,0:11:52.03,0:11:54.00,Default,,0,0,0,,You know,\Nthe one that you refused
+Dialogue: 0,0:11:54.00,0:11:55.60,Default,,0,0,0,,to give her any help with?
+Dialogue: 0,0:11:55.60,0:11:57.73,Default,,0,0,0,,Well, I, perhaps--
+Dialogue: 0,0:11:57.73,0:12:00.46,Default,,0,0,0,,The one who's on\N{\i1}television{\i0}
+Dialogue: 0,0:12:00.47,0:12:02.70,Default,,0,0,0,,running a restaurant\Nfull of zombies?
+Dialogue: 0,0:12:02.70,0:12:05.33,Default,,0,0,0,,Alright, so this one\Nslipped by me a little.
+Dialogue: 0,0:12:05.33,0:12:07.96,Default,,0,0,0,,``A little?`` Dude's on the TV.
+Dialogue: 0,0:12:07.97,0:12:10.44,Default,,0,0,0,,You passed little\Na few miles back.
+Dialogue: 0,0:12:10.43,0:12:13.23,Default,,0,0,0,,It's not my job\Nto help her with her homework.
+Dialogue: 0,0:12:13.23,0:12:16.46,Default,,0,0,0,,I have been guiding the\NTe Xuan Ze for over 300 years.
+Dialogue: 0,0:12:16.47,0:12:18.70,Default,,0,0,0,,I have a very respectable\Nbatting average.
+Dialogue: 0,0:12:18.70,0:12:22.17,Default,,0,0,0,,Well, Babe Ruth,\Nthere's a 3000-year-old mummy
+Dialogue: 0,0:12:22.17,0:12:25.50,Default,,0,0,0,,raising the dead\Nand cooking waffles.
+Dialogue: 0,0:12:25.50,0:12:26.63,Default,,0,0,0,,[cell phone ringing]
+Dialogue: 0,0:12:26.63,0:12:28.06,Default,,0,0,0,,- Hello?\N- Hello, Marcus.
+Dialogue: 0,0:12:28.07,0:12:30.04,Default,,0,0,0,,This is Ray Ray Lee.\NWhat's up, big man?
+Dialogue: 0,0:12:30.03,0:12:32.30,Default,,0,0,0,,Ray Ray? Oh,\NJune's little brother, right?
+Dialogue: 0,0:12:32.30,0:12:33.30,Default,,0,0,0,,How'd you get my number?
+Dialogue: 0,0:12:33.30,0:12:34.53,Default,,0,0,0,,I stole it out of June's diary.
+Dialogue: 0,0:12:34.53,0:12:36.96,Default,,0,0,0,,Listen, have you seen\Nmy sister around?
+Dialogue: 0,0:12:36.97,0:12:38.37,Default,,0,0,0,,Well, no.
+Dialogue: 0,0:12:38.37,0:12:40.64,Default,,0,0,0,,She was supposed to meet me\Nat the library an hour ago.
+Dialogue: 0,0:12:40.63,0:12:42.43,Default,,0,0,0,,Oh, man. She stood you up?
+Dialogue: 0,0:12:42.43,0:12:44.60,Default,,0,0,0,,- That's cold.\N- Man, she didn't stand me up.
+Dialogue: 0,0:12:44.60,0:12:46.23,Default,,0,0,0,,She said she was going\Nto your grandmother's house.
+Dialogue: 0,0:12:46.23,0:12:47.80,Default,,0,0,0,,- You're sayin' she isn't?\N- I don't know.
+Dialogue: 0,0:12:47.80,0:12:49.53,Default,,0,0,0,,I don't pay that much attention\Nto most stuff, you know.
+Dialogue: 0,0:12:49.53,0:12:51.06,Default,,0,0,0,,Well, it's good talkin' to you.\NLater, bro.
+Dialogue: 0,0:12:51.07,0:12:52.77,Default,,0,0,0,,Wait, could you tell me\Nwhere June is..
+Dialogue: 0,0:12:52.77,0:12:54.60,Default,,0,0,0,,She flaked out on Marcus.
+Dialogue: 0,0:12:54.60,0:12:56.07,Default,,0,0,0,,Something's up.
+Dialogue: 0,0:12:56.07,0:12:57.80,Default,,0,0,0,,Way up.
+Dialogue: 0,0:12:57.80,0:12:58.93,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:58.93,0:13:00.96,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:13:00.97,0:13:02.34,Default,,0,0,0,,thud
+Dialogue: 0,0:13:02.33,0:13:03.33,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:13:03.33,0:13:04.53,Default,,0,0,0,,Oh, dude.
+Dialogue: 0,0:13:04.53,0:13:06.63,Default,,0,0,0,,This is just getting\Nmore and more
+Dialogue: 0,0:13:06.63,0:13:08.23,Default,,0,0,0,,'irritating by the minute.'
+Dialogue: 0,0:13:08.23,0:13:09.36,Default,,0,0,0,,bang
+Dialogue: 0,0:13:12.07,0:13:14.37,Default,,0,0,0,,Oh, fabulous. A dungeon.
+Dialogue: 0,0:13:14.37,0:13:16.87,Default,,0,0,0,,Why do all these\Nlosers have dungeons?
+Dialogue: 0,0:13:16.87,0:13:18.14,Default,,0,0,0,,(male #1)\N'We raised Khommen-Ghetit'
+Dialogue: 0,0:13:18.13,0:13:19.30,Default,,0,0,0,,'because he was supposed to be'
+Dialogue: 0,0:13:19.30,0:13:20.80,Default,,0,0,0,,'the source\Nof wealth and power.'
+Dialogue: 0,0:13:20.80,0:13:22.30,Default,,0,0,0,,Excuse me?
+Dialogue: 0,0:13:22.30,0:13:25.27,Default,,0,0,0,,We didn't think that meant\Nopening a fast food chain.
+Dialogue: 0,0:13:25.27,0:13:28.40,Default,,0,0,0,,Then, he locked me up\Njust 'cause I refused a position
+Dialogue: 0,0:13:28.40,0:13:31.53,Default,,0,0,0,,as a regional manager\Nfor the Southwest territories.
+Dialogue: 0,0:13:31.53,0:13:34.43,Default,,0,0,0,,I'm a master of the dark magic,\Nfor Pete's sake.
+Dialogue: 0,0:13:34.43,0:13:36.16,Default,,0,0,0,,Yeah, yeah, yeah, yeah.\NSounds rough.
+Dialogue: 0,0:13:36.17,0:13:38.30,Default,,0,0,0,,How'd you get General Lee\Nup and around again?
+Dialogue: 0,0:13:38.30,0:13:41.13,Default,,0,0,0,,We raised him\Nwith the Orb of Rafuk.
+Dialogue: 0,0:13:41.13,0:13:43.60,Default,,0,0,0,,{\i1}If the orb's not destroyed{\i0}\N{\i1}before sunset{\i0}
+Dialogue: 0,0:13:43.60,0:13:45.37,Default,,0,0,0,,{\i1}Khommen-Ghetit{\i0}\N{\i1}will become immortal.{\i0}
+Dialogue: 0,0:13:45.37,0:13:46.94,Default,,0,0,0,,{\i1}The restaurant chain{\i0}\N{\i1}will pop up{\i0}
+Dialogue: 0,0:13:46.93,0:13:48.16,Default,,0,0,0,,{\i1}on every corner of the city{\i0}
+Dialogue: 0,0:13:48.17,0:13:49.70,Default,,0,0,0,,{\i1}then all over the world.{\i0}
+Dialogue: 0,0:13:49.70,0:13:51.43,Default,,0,0,0,,{\i1}And the dead will never rest.{\i0}
+Dialogue: 0,0:13:51.43,0:13:54.00,Default,,0,0,0,,{\i1}They'll work for him{\i0}\N{\i1}for all eternity..{\i0}
+Dialogue: 0,0:13:54.00,0:13:56.13,Default,,0,0,0,,{\i1}...without overtime.{\i0}
+Dialogue: 0,0:13:56.13,0:13:57.53,Default,,0,0,0,,[sighs]\NGot it.
+Dialogue: 0,0:13:57.53,0:13:59.93,Default,,0,0,0,,Ice the orb, save the world\Nfrom ribs and waffles.
+Dialogue: 0,0:13:59.93,0:14:01.20,Default,,0,0,0,,- I'm out of here.\N- Hey!
+Dialogue: 0,0:14:01.20,0:14:02.50,Default,,0,0,0,,Hey, listen. Take me with you.
+Dialogue: 0,0:14:02.50,0:14:05.10,Default,,0,0,0,,Look, this dungeon\Nis an elaborate maze
+Dialogue: 0,0:14:05.10,0:14:08.67,Default,,0,0,0,,rife with obstacles.\NI know the way out.
+Dialogue: 0,0:14:08.67,0:14:10.24,Default,,0,0,0,,I could help.
+Dialogue: 0,0:14:11.83,0:14:13.36,Default,,0,0,0,,bang
+Dialogue: 0,0:14:14.87,0:14:16.97,Default,,0,0,0,,Okay, but if you're\Ndouble-crossing me
+Dialogue: 0,0:14:16.97,0:14:18.30,Default,,0,0,0,,I'll kick your butt so bad
+Dialogue: 0,0:14:18.30,0:14:20.50,Default,,0,0,0,,you'll be wearing it\Nas shoulder pads.
+Dialogue: 0,0:14:21.43,0:14:23.06,Default,,0,0,0,,You're pretty strong\Nfor a little girl.
+Dialogue: 0,0:14:23.07,0:14:25.40,Default,,0,0,0,,And you're a guy in a dress\Nwho woke up a mummy.
+Dialogue: 0,0:14:27.87,0:14:29.14,Default,,0,0,0,,(Monroe)\N'Ray Ray, this is idiocy.'
+Dialogue: 0,0:14:29.13,0:14:31.30,Default,,0,0,0,,Look, June's gotta be\Nhere somewhere.
+Dialogue: 0,0:14:31.30,0:14:33.93,Default,,0,0,0,,Just try and blend in.
+Dialogue: 0,0:14:33.93,0:14:36.00,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:36.00,0:14:39.20,Default,,0,0,0,,They're zombies.\NYou expect us to blend?
+Dialogue: 0,0:14:39.20,0:14:42.30,Default,,0,0,0,,Watch and learn, dude.
+Dialogue: 0,0:14:42.30,0:14:45.63,Default,,0,0,0,,Brains. Must get brains.
+Dialogue: 0,0:14:45.63,0:14:48.76,Default,,0,0,0,,[mumbling]\NAh, brains.
+Dialogue: 0,0:14:48.77,0:14:50.74,Default,,0,0,0,,You okay there?
+Dialogue: 0,0:14:50.73,0:14:53.16,Default,,0,0,0,,Yeah,\NI-I'm supposed to work, uh..
+Dialogue: 0,0:14:53.17,0:14:54.20,Default,,0,0,0,,The deep fryer?
+Dialogue: 0,0:14:54.20,0:14:55.73,Default,,0,0,0,,Oh, great! Come on.
+Dialogue: 0,0:14:59.13,0:15:01.00,Default,,0,0,0,,Yes, very good.
+Dialogue: 0,0:15:01.00,0:15:02.53,Default,,0,0,0,,You're like James Bond.
+Dialogue: 0,0:15:03.73,0:15:04.86,Default,,0,0,0,,bam
+Dialogue: 0,0:15:04.87,0:15:06.40,Default,,0,0,0,,thud thud thud
+Dialogue: 0,0:15:06.83,0:15:08.93,Default,,0,0,0,,pow pow pow
+Dialogue: 0,0:15:08.93,0:15:10.36,Default,,0,0,0,,That's great.
+Dialogue: 0,0:15:10.37,0:15:12.90,Default,,0,0,0,,Six demons to go,\Nand we're done with level one.
+Dialogue: 0,0:15:12.90,0:15:14.23,Default,,0,0,0,,[panting]\NGreat!
+Dialogue: 0,0:15:15.83,0:15:18.26,Default,,0,0,0,,(male #2)\N'I need six ribs\Nwith the Big Skin Deal Meal..'
+Dialogue: 0,0:15:18.27,0:15:20.60,Default,,0,0,0,,(female #1)\NTwo mega flops,\Nthree rib-o-juniors
+Dialogue: 0,0:15:20.60,0:15:21.93,Default,,0,0,0,,four tasty taters.
+Dialogue: 0,0:15:21.93,0:15:24.56,Default,,0,0,0,,(male #3)\N'I need some more of them taters\Nnow. Come on..'
+Dialogue: 0,0:15:25.17,0:15:27.14,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:27.13,0:15:29.36,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:15:29.37,0:15:30.94,Default,,0,0,0,,(female #2)\N'Six orders of tasty taters'
+Dialogue: 0,0:15:30.93,0:15:32.00,Default,,0,0,0,,'three orders of tater supreme.'
+Dialogue: 0,0:15:32.00,0:15:33.17,Default,,0,0,0,,'Four orders of junior taters.'
+Dialogue: 0,0:15:33.17,0:15:35.60,Default,,0,0,0,,'Three cheesy\Ntasty taters supreme.'
+Dialogue: 0,0:15:35.60,0:15:36.80,Default,,0,0,0,,[gurgling]
+Dialogue: 0,0:15:36.80,0:15:38.67,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:15:38.67,0:15:40.44,Default,,0,0,0,,bang
+Dialogue: 0,0:15:42.00,0:15:44.40,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:15:44.40,0:15:46.77,Default,,0,0,0,,If you're a zombie,\Nthen I'm a prom queen.
+Dialogue: 0,0:15:46.77,0:15:50.64,Default,,0,0,0,,And we both know it's been\Na long time since prom.
+Dialogue: 0,0:15:51.70,0:15:54.53,Default,,0,0,0,,'Not so fast, puppy dog.'
+Dialogue: 0,0:15:54.53,0:15:56.36,Default,,0,0,0,,Little fellers,\Nwhy are y'all messing
+Dialogue: 0,0:15:56.37,0:15:58.17,Default,,0,0,0,,with my nutritious\Nlarge fried barbeque
+Dialogue: 0,0:15:58.17,0:16:00.94,Default,,0,0,0,,at reasonable prices in\Na family friendly environment?
+Dialogue: 0,0:16:00.93,0:16:02.20,Default,,0,0,0,,Family friendly?
+Dialogue: 0,0:16:02.20,0:16:04.17,Default,,0,0,0,,There's dead people\Nserving them.
+Dialogue: 0,0:16:04.17,0:16:07.40,Default,,0,0,0,,Well, pardon us for not living.
+Dialogue: 0,0:16:07.40,0:16:09.27,Default,,0,0,0,,I am sorry we do not meet up
+Dialogue: 0,0:16:09.27,0:16:11.74,Default,,0,0,0,,to your very high standards,\NYour Majesty.
+Dialogue: 0,0:16:11.73,0:16:13.76,Default,,0,0,0,,Besides, puppy dog,\Nthese zombie-fied folks
+Dialogue: 0,0:16:13.77,0:16:17.00,Default,,0,0,0,,cheap as they come, they don't\Neat, sleep, need new clothes.
+Dialogue: 0,0:16:17.00,0:16:19.67,Default,,0,0,0,,Daddy is making bank\Nwith very little overhead.
+Dialogue: 0,0:16:19.67,0:16:21.47,Default,,0,0,0,,I'll tell ya..
+Dialogue: 0,0:16:21.47,0:16:23.24,Default,,0,0,0,,Say,\Nwhere'd that little feller go?
+Dialogue: 0,0:16:23.90,0:16:26.43,Default,,0,0,0,,Hey, brothers and sisters.
+Dialogue: 0,0:16:26.43,0:16:29.30,Default,,0,0,0,,Cast off your\Negg yolks of oppression.
+Dialogue: 0,0:16:30.57,0:16:35.27,Default,,0,0,0,,Free yourselves\Nfrom the bad work related stuff.
+Dialogue: 0,0:16:37.37,0:16:39.80,Default,,0,0,0,,Hey, this mummy dude is, like..
+Dialogue: 0,0:16:39.80,0:16:42.67,Default,,0,0,0,,He's like, Darth Vader,\Nwith his whole breathing heavy
+Dialogue: 0,0:16:42.67,0:16:44.64,Default,,0,0,0,,and strangling guys\Nwith the mind control.
+Dialogue: 0,0:16:44.63,0:16:47.96,Default,,0,0,0,,[gasps]\NBut you kids are\Nthe Stormtroopers.
+Dialogue: 0,0:16:47.97,0:16:49.07,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:16:49.07,0:16:51.10,Default,,0,0,0,,'The cats who do the real work.'
+Dialogue: 0,0:16:51.10,0:16:53.43,Default,,0,0,0,,'But even Stormtroopers\Nget coffee breaks.'
+Dialogue: 0,0:16:53.43,0:16:56.00,Default,,0,0,0,,Come on. Don't you wanna\Nstick it to the man?
+Dialogue: 0,0:16:56.00,0:16:58.90,Default,,0,0,0,,Stick it to the man, baby!
+Dialogue: 0,0:16:58.90,0:17:02.67,Default,,0,0,0,,I do. I do want\Nto stick it to the man.
+Dialogue: 0,0:17:02.67,0:17:04.84,Default,,0,0,0,,I'd like to haunt my relatives.
+Dialogue: 0,0:17:04.83,0:17:07.00,Default,,0,0,0,,Yeah, I-I don't eat lunch
+Dialogue: 0,0:17:07.00,0:17:09.00,Default,,0,0,0,,but I'd sure like\Nthe hour to, you know
+Dialogue: 0,0:17:09.00,0:17:10.53,Default,,0,0,0,,I don't know, read the paper?
+Dialogue: 0,0:17:10.53,0:17:15.40,Default,,0,0,0,,I'd visit a dairy\Nand see how milk is processed.
+Dialogue: 0,0:17:15.40,0:17:17.30,Default,,0,0,0,,[clamoring]
+Dialogue: 0,0:17:19.60,0:17:22.70,Default,,0,0,0,,(all)\NStick it to the man!\NStick it to the man!
+Dialogue: 0,0:17:22.70,0:17:24.63,Default,,0,0,0,,(all)\NStick it to the man!
+Dialogue: 0,0:17:24.63,0:17:26.30,Default,,0,0,0,,Oh, love of..
+Dialogue: 0,0:17:26.30,0:17:29.20,Default,,0,0,0,,You agitate my zombies\Ninto union tazettan.
+Dialogue: 0,0:17:29.20,0:17:32.27,Default,,0,0,0,,Nothin' doin', it's time\Nto triple the workforce.
+Dialogue: 0,0:17:33.17,0:17:35.10,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:17:35.10,0:17:37.17,Default,,0,0,0,,Alright, worm food
+Dialogue: 0,0:17:37.17,0:17:40.30,Default,,0,0,0,,on your feet\Nand man the slop bucket.
+Dialogue: 0,0:17:46.40,0:17:48.40,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:17:49.63,0:17:51.50,Default,,0,0,0,,[cracking]
+Dialogue: 0,0:17:54.53,0:17:56.06,Default,,0,0,0,,bam
+Dialogue: 0,0:18:05.67,0:18:07.77,Default,,0,0,0,,Yee-ha-ha-haw!
+Dialogue: 0,0:18:07.77,0:18:09.87,Default,,0,0,0,,It's a dead man's party.
+Dialogue: 0,0:18:09.87,0:18:12.87,Default,,0,0,0,,Alright,\Nmy Kentucky Fried King Tut.
+Dialogue: 0,0:18:12.87,0:18:16.17,Default,,0,0,0,,No more Mr. Nice Monroe.
+Dialogue: 0,0:18:17.33,0:18:18.53,Default,,0,0,0,,zap
+Dialogue: 0,0:18:21.50,0:18:23.10,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:25.23,0:18:26.40,Default,,0,0,0,,bam
+Dialogue: 0,0:18:26.40,0:18:27.67,Default,,0,0,0,,[shrieking]
+Dialogue: 0,0:18:28.23,0:18:29.50,Default,,0,0,0,,thud
+Dialogue: 0,0:18:30.97,0:18:32.40,Default,,0,0,0,,thud
+Dialogue: 0,0:18:35.03,0:18:36.86,Default,,0,0,0,,[glass shattering]
+Dialogue: 0,0:18:36.87,0:18:38.27,Default,,0,0,0,,[growling]
+Dialogue: 0,0:18:39.27,0:18:40.74,Default,,0,0,0,,bam
+Dialogue: 0,0:18:42.47,0:18:44.64,Default,,0,0,0,,Nice.\NWe're really making good time.
+Dialogue: 0,0:18:44.63,0:18:47.76,Default,,0,0,0,,[panting]\NI'm so glad you're pleased.
+Dialogue: 0,0:18:47.77,0:18:49.10,Default,,0,0,0,,zap
+Dialogue: 0,0:18:49.10,0:18:51.77,Default,,0,0,0,,- What's that?\N- That's my dog.
+Dialogue: 0,0:18:51.77,0:18:53.30,Default,,0,0,0,,And he's showing us the way out.
+Dialogue: 0,0:18:53.30,0:18:54.77,Default,,0,0,0,,You're ready to go, bubba?
+Dialogue: 0,0:18:54.77,0:18:56.50,Default,,0,0,0,,- Sure.\N- Good.
+Dialogue: 0,0:18:56.50,0:18:58.20,Default,,0,0,0,,'Cause it's go-time.
+Dialogue: 0,0:18:59.47,0:19:00.87,Default,,0,0,0,,bam
+Dialogue: 0,0:19:01.90,0:19:04.00,Default,,0,0,0,,Welcome aboard. Come on in.
+Dialogue: 0,0:19:04.00,0:19:06.37,Default,,0,0,0,,Say, hey, Chester, lookin' good.
+Dialogue: 0,0:19:06.37,0:19:07.94,Default,,0,0,0,,You know,\Nin a diseased sort of way.
+Dialogue: 0,0:19:07.93,0:19:10.76,Default,,0,0,0,,[laughs]\NMake yourself comfortable.
+Dialogue: 0,0:19:11.57,0:19:12.97,Default,,0,0,0,,bam
+Dialogue: 0,0:19:12.97,0:19:14.27,Default,,0,0,0,,Tarnation!
+Dialogue: 0,0:19:15.57,0:19:17.10,Default,,0,0,0,,(Juniper)\NAlright.
+Dialogue: 0,0:19:17.10,0:19:20.03,Default,,0,0,0,,I have fought a small army\Nof hillbilly demons
+Dialogue: 0,0:19:20.03,0:19:22.10,Default,,0,0,0,,punched my way through\N200 feet of concrete
+Dialogue: 0,0:19:22.10,0:19:24.27,Default,,0,0,0,,and I lost\Nmy favorite pair of earrings.
+Dialogue: 0,0:19:24.27,0:19:26.20,Default,,0,0,0,,Now, where are you, bandage boy?
+Dialogue: 0,0:19:26.20,0:19:28.87,Default,,0,0,0,,I'm hankerin' for some hurtin'.
+Dialogue: 0,0:19:28.87,0:19:30.14,Default,,0,0,0,,Pardon. Excuse me, I..
+Dialogue: 0,0:19:30.13,0:19:31.43,Default,,0,0,0,,You know, I gotta see\Na man about a horse.
+Dialogue: 0,0:19:31.43,0:19:33.73,Default,,0,0,0,,Heads up!\NHot shootin' comin' through.
+Dialogue: 0,0:19:35.97,0:19:37.67,Default,,0,0,0,,June, alley-oop!
+Dialogue: 0,0:19:37.67,0:19:38.80,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:41.33,0:19:43.16,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:19:44.60,0:19:45.83,Default,,0,0,0,,splash
+Dialogue: 0,0:19:46.37,0:19:47.64,Default,,0,0,0,,boom
+Dialogue: 0,0:19:47.63,0:19:49.70,Default,,0,0,0,,I'll be back.
+Dialogue: 0,0:19:49.70,0:19:51.30,Default,,0,0,0,,All you horse thieves just wait
+Dialogue: 0,0:19:51.30,0:19:54.80,Default,,0,0,0,,for the grand reopening\Nof Skeeter Khommen-Ghetit's
+Dialogue: 0,0:19:54.80,0:19:56.13,Default,,0,0,0,,Waffle and Barbeq..
+Dialogue: 0,0:19:56.13,0:19:57.73,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:19:57.73,0:19:59.43,Default,,0,0,0,,Who do we see\Nabout gettin' paid?
+Dialogue: 0,0:19:59.43,0:20:00.83,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:20:00.83,0:20:02.46,Default,,0,0,0,,[sighs]\NSo..
+Dialogue: 0,0:20:02.47,0:20:05.17,Default,,0,0,0,,Now, I've got to get all these\Nzombies back to their graves
+Dialogue: 0,0:20:05.17,0:20:07.24,Default,,0,0,0,,call Marcus and hope\Nthat he doesn't hate me
+Dialogue: 0,0:20:07.23,0:20:09.06,Default,,0,0,0,,and finish my report.
+Dialogue: 0,0:20:09.07,0:20:10.87,Default,,0,0,0,,Yeah, sounds rough.
+Dialogue: 0,0:20:10.87,0:20:12.84,Default,,0,0,0,,Your concern is overwhelming.
+Dialogue: 0,0:20:12.83,0:20:14.96,Default,,0,0,0,,What do you want me to do? Cry?
+Dialogue: 0,0:20:14.97,0:20:17.50,Default,,0,0,0,,[chomps]\NDude, I've gotta tell ya.
+Dialogue: 0,0:20:17.50,0:20:19.67,Default,,0,0,0,,The mummy may have raised\Na million zombies
+Dialogue: 0,0:20:19.67,0:20:20.80,Default,,0,0,0,,and tried to take over the world
+Dialogue: 0,0:20:20.80,0:20:23.30,Default,,0,0,0,,but he makes a mean waffle.
+Dialogue: 0,0:20:23.30,0:20:24.57,Default,,0,0,0,,Try some, they totally rock.
+Dialogue: 0,0:20:24.57,0:20:27.10,Default,,0,0,0,,Oh, Ray Ray,\Ndon't eat those, they're evil.
+Dialogue: 0,0:20:27.10,0:20:31.23,Default,,0,0,0,,Whatever, man. Hey, zombie dude,\Nget me some syrup.
+Dialogue: 0,0:20:31.23,0:20:32.76,Default,,0,0,0,,chomp chomp chomp
+Dialogue: 0,0:20:32.77,0:20:34.77,Default,,0,0,0,,[crickets chirping]
+Dialogue: 0,0:20:34.77,0:20:36.14,Default,,0,0,0,,(Marcus)\N'This is amazing.'
+Dialogue: 0,0:20:36.13,0:20:38.06,Default,,0,0,0,,Khommen-Ghetit was\None of the chief investors
+Dialogue: 0,0:20:38.07,0:20:40.10,Default,,0,0,0,,in a proposed\Naqueduct system in Egypt?
+Dialogue: 0,0:20:40.10,0:20:42.77,Default,,0,0,0,,Yeah, but it all caved in,\Nand they flooded the city.
+Dialogue: 0,0:20:42.77,0:20:44.24,Default,,0,0,0,,[chuckles]\NWhat a jerk!
+Dialogue: 0,0:20:44.23,0:20:46.70,Default,,0,0,0,,June, this is great.\NWe make an awesome team.
+Dialogue: 0,0:20:46.70,0:20:48.80,Default,,0,0,0,,Thanks. I think so too.
+Dialogue: 0,0:20:48.80,0:20:50.17,Default,,0,0,0,,This stuff is so cool.
+Dialogue: 0,0:20:50.17,0:20:52.14,Default,,0,0,0,,Where'd you get\Nall this info on the mummy?
+Dialogue: 0,0:20:52.13,0:20:54.56,Default,,0,0,0,,I couldn't find anything\Nlike this at the library.
+Dialogue: 0,0:20:54.57,0:20:56.90,Default,,0,0,0,,I have my sources.
+Dialogue: 0,0:20:56.90,0:20:58.57,Default,,0,0,0,,This is so not cool.
+Dialogue: 0,0:20:58.57,0:21:01.47,Default,,0,0,0,,We saved the day. Why do\Nwe have to do her homework?
+Dialogue: 0,0:21:01.47,0:21:03.87,Default,,0,0,0,,We are soldiers\Nin the battle against evil.
+Dialogue: 0,0:21:03.87,0:21:05.87,Default,,0,0,0,,This is our duty,\Nand the faster you write
+Dialogue: 0,0:21:05.87,0:21:07.04,Default,,0,0,0,,the sooner we get out.
+Dialogue: 0,0:21:07.03,0:21:08.73,Default,,0,0,0,,Which I hope is soon,\NI need to be walked.
+Dialogue: 0,0:21:08.73,0:21:12.06,Default,,0,0,0,,(Juniper)\N'I hear complaining,\Nbut I don't hear writing.'
+Dialogue: 0,0:21:12.07,0:21:13.40,Default,,0,0,0,,Well, cheating on homework
+Dialogue: 0,0:21:13.40,0:21:15.87,Default,,0,0,0,,sometimes requires discussin',\Nyou harpy.
+Dialogue: 0,0:21:15.87,0:21:17.67,Default,,0,0,0,,- We're on a case.\N- Yeah.
+Dialogue: 0,0:21:17.67,0:21:19.27,Default,,0,0,0,,We're soldiers for evil.
+Dialogue: 0,0:21:19.27,0:21:21.34,Default,,0,0,0,,Soldiers\N{\i1}against{\i0}\Nevil!
+Dialogue: 0,0:21:21.33,0:21:24.10,Default,,0,0,0,,I'm considering my options.
+Dialogue: 0,0:21:24.10,0:21:27.27,Default,,0,0,0,,{\i1}(Ray Ray){\i0}\N{\i1}But look what I made.{\i0}\N{\i1}Ha ha ha.{\i0}
+Dialogue: 0,0:21:28.30,0:21:30.83,Default,,0,0,0,,[instrumental music]
